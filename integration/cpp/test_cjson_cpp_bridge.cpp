@@ -12,6 +12,7 @@ int main() {
     assert(out.find("\"ok\":") != std::string::npos);
 
     assert(multilang_cpp_normalize_json(nullptr) == nullptr);
+    assert(multilang_cpp_normalize_json("") == nullptr);
     assert(multilang_cpp_normalize_json("{invalid json") == nullptr);
     multilang_cpp_free(nullptr);
     return 0;

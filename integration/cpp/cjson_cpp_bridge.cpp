@@ -3,7 +3,7 @@
 #include <cJSON.h>
 
 extern "C" char *multilang_cpp_normalize_json(const char *text) {
-    if (text == nullptr) {
+    if (text == nullptr || text[0] == '\0') {
         return nullptr;
     }
     cJSON *root = cJSON_Parse(text);
