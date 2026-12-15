@@ -1,30 +1,30 @@
-# TypeScript coverage delta fixture (QA #4)
+# Java coverage delta fixture (TDL-77 QA #4)
 
-Minimal **vitest + `@vitest/coverage-istanbul`** checkout for **`vitest-coverage` → `ts-coverage-delta`** on Testable dev.
+Minimal **Maven + JaCoCo** checkout for **`jacoco` → `coverage_delta`** on Testable dev.
 
-Derived from [Nandhini-Testable/TS_tooltriggering_fix](https://github.com/Nandhini-Testable/TS_tooltriggering_fix) branch **`TS_V22_ESBUILD_BUN_MICRO`** (domain package + vitest specs only).
+Derived from [singleLanguageRepo `JV_V11_MAVEN_THINJAR_MONO_2`](https://github.com/automationqa-testing/singleLanguageRepo/tree/JV_V11_MAVEN_THINJAR_MONO_2): `pom.xml`, `src/`, and jacoco tool trigger only.
 
 ## Scan this repo
 
 | Field | Value |
 |--------|--------|
-| **Branch** | `Typescript_check` |
-| **Language** | TypeScript (Node / vitest) |
+| **Branch** | `Java_check` |
+| **Language** | Java 11 (Maven) |
 
-No C/C++ CMake tree — gcovr / diff-cover / def-use are **out of scope** on this branch.
+No TypeScript or C/C++ tree on this branch.
 
-## PASS signals
+## PASS signals (S3 / artifacts)
 
-1. **vitest-coverage** — completed; artifacts include `cobertura-coverage.xml` and `coverage-final.json`.
-2. **ts-coverage-delta** — completed on a **second** scan of the same branch (not `no_cobertura_input`); first scan may skip with no baseline.
+1. **jacoco** — completed; **`jacoco.xml`** (JaCoCo report) present.
+2. **coverage_delta** — completed or measured skip consistent with a **prior** dev run on this branch; **not** a new failure mode introduced by TDL-77. Compare `coverage_delta.json` to a **pre-fix** scan of the same corpus if possible.
 
 ## Local smoke
 
 ```bash
-npm ci
-npm run test:vitest
+mvn -q verify
+# report: target/site/jacoco/jacoco.xml
 ```
 
 ## Second scan
 
-Change a covered `.ts` file under `packages/domain/src/`, push, and scan again. `ts-coverage-delta` should report changed lines vs the first scan.
+Change a covered `.java` under `src/main/java/`, push, scan again. `coverage_delta` should report patch/churn vs the first scan baseline.
