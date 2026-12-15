@@ -8,3 +8,7 @@ venv/
 *.dll
 *.so
 *.dylib
+node_modules/
+coverage-vitest/
+dist/
+package-lock.json
