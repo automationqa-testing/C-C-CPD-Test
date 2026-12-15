@@ -17,9 +17,13 @@ Mocha, nyc, c8, esbuild, services microservices, analysis fixtures, and other no
 ## Local smoke
 
 ```bash
-npm install
+npm ci
 npm run test:vitest
 ```
+
+Committed **`package-lock.json`** so the worker can run reproducible **`npm ci`** (istanbul + vitest devDeps).
+
+**No C/C++ tree** on this branch — use `C_CPP_Testing` / `basline_run_Test` for gcovr / diff-cover / def-use.
 
 ## Testable
 

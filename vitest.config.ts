@@ -24,7 +24,7 @@ export default defineConfig({
       reporter: ["text", "json-summary", "json", "cobertura"],
       reportsDirectory: "coverage-vitest",
       include: ["packages/domain/src/**/*.ts"],
-      exclude: ["tests/**", "Tool Triggering (Synthetic Data)/**", "cjson-ccpp-golden/**", "integration/**"],
+      exclude: ["tests/**", "Tool Triggering (Synthetic Data)/**"],
     },
   },
 });
