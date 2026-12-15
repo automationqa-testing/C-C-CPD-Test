@@ -1,0 +1,18 @@
+[
+  {
+    "studentId": "STU-FIX-1001",
+    "fullName": "Alexandra Fiction",
+    "email": "alexandra.fiction@example-school.test",
+    "phone": "+1-555-0100",
+    "dateOfBirth": "2010-03-14",
+    "ssnLike": "000-12-3456"
+  },
+  {
+    "studentId": "STU-FIX-1002",
+    "fullName": "Jordan Sampleton",
+    "email": "jordan.sampleton@example-school.test",
+    "phone": "+1-555-0101",
+    "dateOfBirth": "2009-11-02",
+    "ssnLike": "000-98-7654"
+  }
+]
