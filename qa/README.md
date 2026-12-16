@@ -56,13 +56,15 @@ Additional failed checks on the same resources (same scan, 13 total): `CKV2_AWS_
 
 Scores come from the **runner**, not this repo. After a fresh scan on Testable dev pointing at this branch:
 
-| Taxonomy leaf | Metric key | Expected direction |
-|---------------|------------|-------------------|
-| Open Firewall Rules → Open Network Access | `iac.open_firewall_score` | **70** (30-point deduction per open-port mapping) |
-| Unencrypted Storage → Storage Encryption Gap | `iac.unencrypted_storage_score` | **Below 100** (25-point class deduction) |
-| Public Storage Access → Public Exposure Risk | `iac.public_storage_score` | **Below 100** (40-point class deduction) |
+| Taxonomy leaf (gate: IaC Security) | After fix (new scan) | Before fix |
+|-----------------------------------|----------------------|------------|
+| Open Firewall Rules → Open Network Access | **70** (one open port, −30) | **100** |
+| Unencrypted Storage → Storage Encryption Gap | **Below 100** (−25 per unencrypted resource) | **100** |
+| Public Storage Access → Public Exposure Risk | **Below 100** (−40 per public resource) | **100** |
 
-Exact numbers depend on how many mapped checks fail in the JSON report.
+Exact post-fix values depend on which Checkov checks the deployed runner raises and maps; use a **new scan** after the 16 Dec dev rollout (pre-rollout runs keep old values).
+
+**Out of scope for this fix:** CIS Benchmark may stay “not measured”; Azure/GCP open-port findings may still score **100**.
 
 ## Evidence validation checklist
 
@@ -95,8 +97,8 @@ When validating on Testable dev, also spot-check:
 
 ## Testable dev — run this branch
 
-1. Push branch `feature/TDL-87-checkov-iac-validation` (after approval).
-2. In Testable dev, connect or select repository `automationqa-testing/C-C-CPD-Test` on that branch.
+1. Use branch **`BUG-TDL-87`** ([`automationqa-testing/C-C-CPD-Test`](https://github.com/automationqa-testing/C-C-CPD-Test)).
+2. On **dev** ([dev-app.testable.cloud](https://dev-app.testable.cloud)), build **`dff2a21ea`** (PR #1305) — not QA (older Nov build).
 3. Enable IaC / Checkov (and KICS if regression requires it).
 4. Trigger a **fresh** scan (new commit or manual re-run).
 5. Compare violations and `iac.*_score` metrics to the checklist above and Taxonomy Gate HTML.
