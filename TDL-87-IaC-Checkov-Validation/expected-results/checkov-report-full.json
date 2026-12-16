@@ -1,0 +1,2266 @@
+﻿[
+    {
+        "check_type": "terraform",
+        "results": {
+            "failed_checks": [
+                {
+                    "check_id": "CKV_AWS_252",
+                    "bc_check_id": "BC_AWS_GENERAL_175",
+                    "check_name": "Ensure CloudTrail defines an SNS Topic",
+                    "check_result": {
+                        "result": "FAILED",
+                        "evaluated_keys": [
+                            "sns_topic_name"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\cis-benchmark\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/cis-benchmark/main.tf",
+                    "file_line_range": [
+                        6,
+                        12
+                    ],
+                    "resource": "module.cis_benchmark.aws_cloudtrail.tdl87_cis_trail",
+                    "evaluations": null,
+                    "check_class": "checkov.terraform.checks.resource.aws.CloudtrailDefinesSNSTopic",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": "\\main.tf",
+                    "caller_file_line_range": [
+                        33,
+                        37
+                    ],
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-aws-cloudtrail-defines-an-sns-topic",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_35",
+                    "bc_check_id": "BC_AWS_LOGGING_7",
+                    "check_name": "Ensure CloudTrail logs are encrypted at rest using KMS CMKs",
+                    "check_result": {
+                        "result": "FAILED",
+                        "evaluated_keys": [
+                            "kms_key_id"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\cis-benchmark\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/cis-benchmark/main.tf",
+                    "file_line_range": [
+                        6,
+                        12
+                    ],
+                    "resource": "module.cis_benchmark.aws_cloudtrail.tdl87_cis_trail",
+                    "evaluations": null,
+                    "check_class": "checkov.terraform.checks.resource.aws.CloudtrailEncryptionWithCMK",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": "\\main.tf",
+                    "caller_file_line_range": [
+                        33,
+                        37
+                    ],
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/logging-7",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_36",
+                    "bc_check_id": "BC_AWS_LOGGING_2",
+                    "check_name": "Ensure CloudTrail log file validation is enabled",
+                    "check_result": {
+                        "result": "FAILED",
+                        "evaluated_keys": [
+                            "enable_log_file_validation"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\cis-benchmark\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/cis-benchmark/main.tf",
+                    "file_line_range": [
+                        6,
+                        12
+                    ],
+                    "resource": "module.cis_benchmark.aws_cloudtrail.tdl87_cis_trail",
+                    "evaluations": null,
+                    "check_class": "checkov.terraform.checks.resource.aws.CloudtrailLogValidation",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": "\\main.tf",
+                    "caller_file_line_range": [
+                        33,
+                        37
+                    ],
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/logging-2",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_67",
+                    "bc_check_id": "BC_AWS_LOGGING_1",
+                    "check_name": "Ensure CloudTrail is enabled in all Regions",
+                    "check_result": {
+                        "result": "FAILED",
+                        "evaluated_keys": [
+                            "is_multi_region_trail"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\cis-benchmark\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/cis-benchmark/main.tf",
+                    "file_line_range": [
+                        6,
+                        12
+                    ],
+                    "resource": "module.cis_benchmark.aws_cloudtrail.tdl87_cis_trail",
+                    "evaluations": null,
+                    "check_class": "checkov.terraform.checks.resource.aws.CloudtrailMultiRegion",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": "\\main.tf",
+                    "caller_file_line_range": [
+                        33,
+                        37
+                    ],
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/logging-1",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_9",
+                    "bc_check_id": "BC_AWS_IAM_11",
+                    "check_name": "Ensure IAM password policy expires passwords within 90 days or less",
+                    "check_result": {
+                        "result": "FAILED",
+                        "evaluated_keys": [
+                            "max_password_age"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\cis-benchmark\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/cis-benchmark/main.tf",
+                    "file_line_range": [
+                        19,
+                        28
+                    ],
+                    "resource": "module.cis_benchmark.aws_iam_account_password_policy.tdl87_cis_weak",
+                    "evaluations": null,
+                    "check_class": "checkov.terraform.checks.resource.aws.PasswordPolicyExpiration",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": "\\main.tf",
+                    "caller_file_line_range": [
+                        33,
+                        37
+                    ],
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-iam-policies/iam-11",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_10",
+                    "bc_check_id": "BC_AWS_IAM_9",
+                    "check_name": "Ensure IAM password policy requires minimum length of 14 or greater",
+                    "check_result": {
+                        "result": "FAILED",
+                        "evaluated_keys": [
+                            "minimum_password_length"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\cis-benchmark\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/cis-benchmark/main.tf",
+                    "file_line_range": [
+                        19,
+                        28
+                    ],
+                    "resource": "module.cis_benchmark.aws_iam_account_password_policy.tdl87_cis_weak",
+                    "evaluations": null,
+                    "check_class": "checkov.terraform.checks.resource.aws.PasswordPolicyLength",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": "\\main.tf",
+                    "caller_file_line_range": [
+                        33,
+                        37
+                    ],
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-iam-policies/iam-9-1",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_11",
+                    "bc_check_id": "BC_AWS_IAM_6",
+                    "check_name": "Ensure IAM password policy requires at least one lowercase letter",
+                    "check_result": {
+                        "result": "FAILED",
+                        "evaluated_keys": [
+                            "require_lowercase_characters"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\cis-benchmark\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/cis-benchmark/main.tf",
+                    "file_line_range": [
+                        19,
+                        28
+                    ],
+                    "resource": "module.cis_benchmark.aws_iam_account_password_policy.tdl87_cis_weak",
+                    "evaluations": null,
+                    "check_class": "checkov.terraform.checks.resource.aws.PasswordPolicyLowercaseLetter",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": "\\main.tf",
+                    "caller_file_line_range": [
+                        33,
+                        37
+                    ],
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-iam-policies/iam-6",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_12",
+                    "bc_check_id": "BC_AWS_IAM_8",
+                    "check_name": "Ensure IAM password policy requires at least one number",
+                    "check_result": {
+                        "result": "FAILED",
+                        "evaluated_keys": [
+                            "require_numbers"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\cis-benchmark\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/cis-benchmark/main.tf",
+                    "file_line_range": [
+                        19,
+                        28
+                    ],
+                    "resource": "module.cis_benchmark.aws_iam_account_password_policy.tdl87_cis_weak",
+                    "evaluations": null,
+                    "check_class": "checkov.terraform.checks.resource.aws.PasswordPolicyNumber",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": "\\main.tf",
+                    "caller_file_line_range": [
+                        33,
+                        37
+                    ],
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-iam-policies/iam-8",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_14",
+                    "bc_check_id": "BC_AWS_IAM_7",
+                    "check_name": "Ensure IAM password policy requires at least one symbol",
+                    "check_result": {
+                        "result": "FAILED",
+                        "evaluated_keys": [
+                            "require_symbols"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\cis-benchmark\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/cis-benchmark/main.tf",
+                    "file_line_range": [
+                        19,
+                        28
+                    ],
+                    "resource": "module.cis_benchmark.aws_iam_account_password_policy.tdl87_cis_weak",
+                    "evaluations": null,
+                    "check_class": "checkov.terraform.checks.resource.aws.PasswordPolicySymbol",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": "\\main.tf",
+                    "caller_file_line_range": [
+                        33,
+                        37
+                    ],
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-iam-policies/iam-7",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_15",
+                    "bc_check_id": "BC_AWS_IAM_5",
+                    "check_name": "Ensure IAM password policy requires at least one uppercase letter",
+                    "check_result": {
+                        "result": "FAILED",
+                        "evaluated_keys": [
+                            "require_uppercase_characters"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\cis-benchmark\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/cis-benchmark/main.tf",
+                    "file_line_range": [
+                        19,
+                        28
+                    ],
+                    "resource": "module.cis_benchmark.aws_iam_account_password_policy.tdl87_cis_weak",
+                    "evaluations": null,
+                    "check_class": "checkov.terraform.checks.resource.aws.PasswordPolicyUppercaseLetter",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": "\\main.tf",
+                    "caller_file_line_range": [
+                        33,
+                        37
+                    ],
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-iam-policies/iam-5",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_23",
+                    "bc_check_id": "BC_AWS_NETWORKING_31",
+                    "check_name": "Ensure every security group and rule has a description",
+                    "check_result": {
+                        "result": "FAILED",
+                        "evaluated_keys": [
+                            "description",
+                            "egress/[0]"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\firewall\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\firewall\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/firewall/main.tf",
+                    "file_line_range": [
+                        3,
+                        21
+                    ],
+                    "resource": "module.firewall.aws_security_group.tdl87_open_ssh_from_internet",
+                    "evaluations": null,
+                    "check_class": "checkov.terraform.checks.resource.aws.SecurityGroupRuleDescription",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": "\\main.tf",
+                    "caller_file_line_range": [
+                        15,
+                        19
+                    ],
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-networking-policies/networking-31",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\firewall\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_382",
+                    "bc_check_id": "BC_AWS_IAM_93",
+                    "check_name": "Ensure no security groups allow egress from 0.0.0.0:0 to port -1",
+                    "check_result": {
+                        "result": "FAILED",
+                        "evaluated_keys": [
+                            "egress/[0]/from_port",
+                            "egress/[0]/to_port",
+                            "egress/[0]/cidr_blocks",
+                            "egress/[0]/ipv6_cidr_blocks"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\firewall\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\firewall\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/firewall/main.tf",
+                    "file_line_range": [
+                        3,
+                        21
+                    ],
+                    "resource": "module.firewall.aws_security_group.tdl87_open_ssh_from_internet",
+                    "evaluations": null,
+                    "check_class": "checkov.terraform.checks.resource.aws.SecurityGroupUnrestrictedEgressAny",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": "\\main.tf",
+                    "caller_file_line_range": [
+                        15,
+                        19
+                    ],
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-networking-policies/bc-aws-382",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\firewall\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_24",
+                    "bc_check_id": "BC_AWS_NETWORKING_1",
+                    "check_name": "Ensure no security groups allow ingress from 0.0.0.0:0 to port 22",
+                    "check_result": {
+                        "result": "FAILED",
+                        "evaluated_keys": [
+                            "ingress/[0]/from_port",
+                            "ingress/[0]/to_port",
+                            "ingress/[0]/cidr_blocks",
+                            "ingress/[0]/ipv6_cidr_blocks"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\firewall\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\firewall\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/firewall/main.tf",
+                    "file_line_range": [
+                        3,
+                        21
+                    ],
+                    "resource": "module.firewall.aws_security_group.tdl87_open_ssh_from_internet",
+                    "evaluations": null,
+                    "check_class": "checkov.terraform.checks.resource.aws.SecurityGroupUnrestrictedIngress22",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": "\\main.tf",
+                    "caller_file_line_range": [
+                        15,
+                        19
+                    ],
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-networking-policies/networking-1-port-security",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\firewall\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_25",
+                    "bc_check_id": "BC_AWS_NETWORKING_2",
+                    "check_name": "Ensure no security groups allow ingress from 0.0.0.0:0 to port 3389",
+                    "check_result": {
+                        "result": "FAILED",
+                        "evaluated_keys": [
+                            "from_port",
+                            "to_port",
+                            "cidr_blocks",
+                            "ipv6_cidr_blocks"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\firewall\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\firewall\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/firewall/main.tf",
+                    "file_line_range": [
+                        23,
+                        31
+                    ],
+                    "resource": "module.firewall.aws_security_group_rule.tdl87_wide_open_ingress",
+                    "evaluations": null,
+                    "check_class": "checkov.terraform.checks.resource.aws.SecurityGroupUnrestrictedIngress3389",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": "\\main.tf",
+                    "caller_file_line_range": [
+                        15,
+                        19
+                    ],
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-networking-policies/networking-2",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\firewall\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_53",
+                    "bc_check_id": "BC_AWS_S3_19",
+                    "check_name": "Ensure S3 bucket has block public ACLS enabled",
+                    "check_result": {
+                        "result": "FAILED",
+                        "evaluated_keys": [
+                            "block_public_acls"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\public-storage\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/public-storage/main.tf",
+                    "file_line_range": [
+                        8,
+                        15
+                    ],
+                    "resource": "module.public_storage.aws_s3_bucket_public_access_block.tdl87_public_disabled",
+                    "evaluations": null,
+                    "check_class": "checkov.terraform.checks.resource.aws.S3BlockPublicACLs",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": "\\main.tf",
+                    "caller_file_line_range": [
+                        27,
+                        31
+                    ],
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/bc-aws-s3-19",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_54",
+                    "bc_check_id": "BC_AWS_S3_20",
+                    "check_name": "Ensure S3 bucket has block public policy enabled",
+                    "check_result": {
+                        "result": "FAILED",
+                        "evaluated_keys": [
+                            "block_public_policy"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\public-storage\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/public-storage/main.tf",
+                    "file_line_range": [
+                        8,
+                        15
+                    ],
+                    "resource": "module.public_storage.aws_s3_bucket_public_access_block.tdl87_public_disabled",
+                    "evaluations": null,
+                    "check_class": "checkov.terraform.checks.resource.aws.S3BlockPublicPolicy",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": "\\main.tf",
+                    "caller_file_line_range": [
+                        27,
+                        31
+                    ],
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/bc-aws-s3-20",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_55",
+                    "bc_check_id": "BC_AWS_S3_21",
+                    "check_name": "Ensure S3 bucket has ignore public ACLs enabled",
+                    "check_result": {
+                        "result": "FAILED",
+                        "evaluated_keys": [
+                            "ignore_public_acls"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\public-storage\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/public-storage/main.tf",
+                    "file_line_range": [
+                        8,
+                        15
+                    ],
+                    "resource": "module.public_storage.aws_s3_bucket_public_access_block.tdl87_public_disabled",
+                    "evaluations": null,
+                    "check_class": "checkov.terraform.checks.resource.aws.S3IgnorePublicACLs",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": "\\main.tf",
+                    "caller_file_line_range": [
+                        27,
+                        31
+                    ],
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/bc-aws-s3-21",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_56",
+                    "bc_check_id": "BC_AWS_S3_22",
+                    "check_name": "Ensure S3 bucket has 'restrict_public_buckets' enabled",
+                    "check_result": {
+                        "result": "FAILED",
+                        "evaluated_keys": [
+                            "restrict_public_buckets"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\public-storage\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/public-storage/main.tf",
+                    "file_line_range": [
+                        8,
+                        15
+                    ],
+                    "resource": "module.public_storage.aws_s3_bucket_public_access_block.tdl87_public_disabled",
+                    "evaluations": null,
+                    "check_class": "checkov.terraform.checks.resource.aws.S3RestrictPublicBuckets",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": "\\main.tf",
+                    "caller_file_line_range": [
+                        27,
+                        31
+                    ],
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/bc-aws-s3-22",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_70",
+                    "bc_check_id": "BC_AWS_S3_23",
+                    "check_name": "Ensure S3 bucket does not allow an action with any Principal",
+                    "check_result": {
+                        "result": "FAILED",
+                        "evaluated_keys": [
+                            "policy"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\public-storage\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/public-storage/main.tf",
+                    "file_line_range": [
+                        17,
+                        34
+                    ],
+                    "resource": "module.public_storage.aws_s3_bucket_policy.tdl87_public_read",
+                    "evaluations": null,
+                    "check_class": "checkov.terraform.checks.resource.aws.S3AllowsAnyPrincipal",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": "\\main.tf",
+                    "caller_file_line_range": [
+                        27,
+                        31
+                    ],
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/bc-aws-s3-23",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_3",
+                    "bc_check_id": "BC_AWS_GENERAL_3",
+                    "check_name": "Ensure all data stored in the EBS is securely encrypted",
+                    "check_result": {
+                        "result": "FAILED",
+                        "evaluated_keys": [
+                            "encrypted"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\unencrypted-storage\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\unencrypted-storage\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/unencrypted-storage/main.tf",
+                    "file_line_range": [
+                        10,
+                        14
+                    ],
+                    "resource": "module.unencrypted_storage.aws_ebs_volume.tdl87_unencrypted",
+                    "evaluations": null,
+                    "check_class": "checkov.terraform.checks.resource.aws.EBSEncryption",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": "\\main.tf",
+                    "caller_file_line_range": [
+                        21,
+                        25
+                    ],
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/general-3-encrypt-ebs-volume",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\unencrypted-storage\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_189",
+                    "bc_check_id": "BC_AWS_GENERAL_109",
+                    "check_name": "Ensure EBS Volume is encrypted by KMS using a customer managed Key (CMK)",
+                    "check_result": {
+                        "result": "FAILED",
+                        "evaluated_keys": [
+                            "kms_key_id"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\unencrypted-storage\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\unencrypted-storage\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/unencrypted-storage/main.tf",
+                    "file_line_range": [
+                        10,
+                        14
+                    ],
+                    "resource": "module.unencrypted_storage.aws_ebs_volume.tdl87_unencrypted",
+                    "evaluations": null,
+                    "check_class": "checkov.terraform.checks.resource.aws.EBSVolumeEncryptedWithCMK",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": "\\main.tf",
+                    "caller_file_line_range": [
+                        21,
+                        25
+                    ],
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/bc-aws-general-109",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\unencrypted-storage\\main.tf"
+                },
+                {
+                    "check_id": "CKV2_AWS_10",
+                    "bc_check_id": "BC_AWS_LOGGING_27",
+                    "check_name": "Ensure CloudTrail trails are integrated with CloudWatch Logs",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_cloudtrail": {
+                                "tdl87_cis_trail": {
+                                    "__end_line__": 12,
+                                    "__start_line__": 6,
+                                    "enable_log_file_validation": [
+                                        false
+                                    ],
+                                    "include_global_service_events": [
+                                        true
+                                    ],
+                                    "is_multi_region_trail": [
+                                        false
+                                    ],
+                                    "name": [
+                                        "tdl87-checkov-validation-cis-trail"
+                                    ],
+                                    "s3_bucket_name": [
+                                        "tdl87-checkov-validation-cis-trail-logs"
+                                    ],
+                                    "__address__": "module.cis_benchmark.aws_cloudtrail.tdl87_cis_trail",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "cloud_watch_logs_group_arn",
+                            "resource_type"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\cis-benchmark\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/cis-benchmark/main.tf",
+                    "file_line_range": [
+                        6,
+                        12
+                    ],
+                    "resource": "module.cis_benchmark.aws_cloudtrail.tdl87_cis_trail",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/ensure-cloudtrail-trails-are-integrated-with-cloudwatch-logs",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf"
+                },
+                {
+                    "check_id": "CKV2_AWS_62",
+                    "bc_check_id": "BC_AWS_LOGGING_36",
+                    "check_name": "Ensure S3 buckets should have event notifications enabled",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_s3_bucket": {
+                                "tdl87_cis_trail_logs": {
+                                    "__end_line__": 17,
+                                    "__start_line__": 14,
+                                    "bucket": [
+                                        "tdl87-checkov-validation-cis-trail-logs"
+                                    ],
+                                    "force_destroy": [
+                                        true
+                                    ],
+                                    "__address__": "module.cis_benchmark.aws_s3_bucket.tdl87_cis_trail_logs",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "resource_type"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\cis-benchmark\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/cis-benchmark/main.tf",
+                    "file_line_range": [
+                        14,
+                        17
+                    ],
+                    "resource": "module.cis_benchmark.aws_s3_bucket.tdl87_cis_trail_logs",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/bc-aws-2-62",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf"
+                },
+                {
+                    "check_id": "CKV2_AWS_62",
+                    "bc_check_id": "BC_AWS_LOGGING_36",
+                    "check_name": "Ensure S3 buckets should have event notifications enabled",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_s3_bucket": {
+                                "tdl87_public": {
+                                    "__end_line__": 6,
+                                    "__start_line__": 3,
+                                    "bucket": [
+                                        "tdl87-checkov-validation-public"
+                                    ],
+                                    "force_destroy": [
+                                        true
+                                    ],
+                                    "__address__": "module.public_storage.aws_s3_bucket.tdl87_public",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "resource_type"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\public-storage\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/public-storage/main.tf",
+                    "file_line_range": [
+                        3,
+                        6
+                    ],
+                    "resource": "module.public_storage.aws_s3_bucket.tdl87_public",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/bc-aws-2-62",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf"
+                },
+                {
+                    "check_id": "CKV2_AWS_62",
+                    "bc_check_id": "BC_AWS_LOGGING_36",
+                    "check_name": "Ensure S3 buckets should have event notifications enabled",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_s3_bucket": {
+                                "tdl87_unencrypted": {
+                                    "__end_line__": 6,
+                                    "__start_line__": 3,
+                                    "bucket": [
+                                        "tdl87-checkov-validation-unencrypted"
+                                    ],
+                                    "force_destroy": [
+                                        true
+                                    ],
+                                    "__address__": "module.unencrypted_storage.aws_s3_bucket.tdl87_unencrypted",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "resource_type"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\unencrypted-storage\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\unencrypted-storage\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/unencrypted-storage/main.tf",
+                    "file_line_range": [
+                        3,
+                        6
+                    ],
+                    "resource": "module.unencrypted_storage.aws_s3_bucket.tdl87_unencrypted",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/bc-aws-2-62",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\unencrypted-storage\\main.tf"
+                },
+                {
+                    "check_id": "CKV2_AWS_61",
+                    "bc_check_id": "BC_AWS_LOGGING_35",
+                    "check_name": "Ensure that an S3 bucket has a lifecycle configuration",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_s3_bucket": {
+                                "tdl87_cis_trail_logs": {
+                                    "__end_line__": 17,
+                                    "__start_line__": 14,
+                                    "bucket": [
+                                        "tdl87-checkov-validation-cis-trail-logs"
+                                    ],
+                                    "force_destroy": [
+                                        true
+                                    ],
+                                    "__address__": "module.cis_benchmark.aws_s3_bucket.tdl87_cis_trail_logs",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "lifecycle_rule",
+                            "resource_type"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\cis-benchmark\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/cis-benchmark/main.tf",
+                    "file_line_range": [
+                        14,
+                        17
+                    ],
+                    "resource": "module.cis_benchmark.aws_s3_bucket.tdl87_cis_trail_logs",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/bc-aws-2-61",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf"
+                },
+                {
+                    "check_id": "CKV2_AWS_61",
+                    "bc_check_id": "BC_AWS_LOGGING_35",
+                    "check_name": "Ensure that an S3 bucket has a lifecycle configuration",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_s3_bucket": {
+                                "tdl87_public": {
+                                    "__end_line__": 6,
+                                    "__start_line__": 3,
+                                    "bucket": [
+                                        "tdl87-checkov-validation-public"
+                                    ],
+                                    "force_destroy": [
+                                        true
+                                    ],
+                                    "__address__": "module.public_storage.aws_s3_bucket.tdl87_public",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "lifecycle_rule",
+                            "resource_type"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\public-storage\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/public-storage/main.tf",
+                    "file_line_range": [
+                        3,
+                        6
+                    ],
+                    "resource": "module.public_storage.aws_s3_bucket.tdl87_public",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/bc-aws-2-61",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf"
+                },
+                {
+                    "check_id": "CKV2_AWS_61",
+                    "bc_check_id": "BC_AWS_LOGGING_35",
+                    "check_name": "Ensure that an S3 bucket has a lifecycle configuration",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_s3_bucket": {
+                                "tdl87_unencrypted": {
+                                    "__end_line__": 6,
+                                    "__start_line__": 3,
+                                    "bucket": [
+                                        "tdl87-checkov-validation-unencrypted"
+                                    ],
+                                    "force_destroy": [
+                                        true
+                                    ],
+                                    "__address__": "module.unencrypted_storage.aws_s3_bucket.tdl87_unencrypted",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "lifecycle_rule",
+                            "resource_type"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\unencrypted-storage\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\unencrypted-storage\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/unencrypted-storage/main.tf",
+                    "file_line_range": [
+                        3,
+                        6
+                    ],
+                    "resource": "module.unencrypted_storage.aws_s3_bucket.tdl87_unencrypted",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-logging-policies/bc-aws-2-61",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\unencrypted-storage\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_18",
+                    "bc_check_id": "BC_AWS_S3_13",
+                    "check_name": "Ensure the S3 bucket has access logging enabled",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_s3_bucket": {
+                                "tdl87_cis_trail_logs": {
+                                    "__end_line__": 17,
+                                    "__start_line__": 14,
+                                    "bucket": [
+                                        "tdl87-checkov-validation-cis-trail-logs"
+                                    ],
+                                    "force_destroy": [
+                                        true
+                                    ],
+                                    "__address__": "module.cis_benchmark.aws_s3_bucket.tdl87_cis_trail_logs",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "logging",
+                            "resource_type"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\cis-benchmark\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/cis-benchmark/main.tf",
+                    "file_line_range": [
+                        14,
+                        17
+                    ],
+                    "resource": "module.cis_benchmark.aws_s3_bucket.tdl87_cis_trail_logs",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-13-enable-logging",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_18",
+                    "bc_check_id": "BC_AWS_S3_13",
+                    "check_name": "Ensure the S3 bucket has access logging enabled",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_s3_bucket": {
+                                "tdl87_public": {
+                                    "__end_line__": 6,
+                                    "__start_line__": 3,
+                                    "bucket": [
+                                        "tdl87-checkov-validation-public"
+                                    ],
+                                    "force_destroy": [
+                                        true
+                                    ],
+                                    "__address__": "module.public_storage.aws_s3_bucket.tdl87_public",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "logging",
+                            "resource_type"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\public-storage\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/public-storage/main.tf",
+                    "file_line_range": [
+                        3,
+                        6
+                    ],
+                    "resource": "module.public_storage.aws_s3_bucket.tdl87_public",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-13-enable-logging",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_18",
+                    "bc_check_id": "BC_AWS_S3_13",
+                    "check_name": "Ensure the S3 bucket has access logging enabled",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_s3_bucket": {
+                                "tdl87_unencrypted": {
+                                    "__end_line__": 6,
+                                    "__start_line__": 3,
+                                    "bucket": [
+                                        "tdl87-checkov-validation-unencrypted"
+                                    ],
+                                    "force_destroy": [
+                                        true
+                                    ],
+                                    "__address__": "module.unencrypted_storage.aws_s3_bucket.tdl87_unencrypted",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "logging",
+                            "resource_type"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\unencrypted-storage\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\unencrypted-storage\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/unencrypted-storage/main.tf",
+                    "file_line_range": [
+                        3,
+                        6
+                    ],
+                    "resource": "module.unencrypted_storage.aws_s3_bucket.tdl87_unencrypted",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-13-enable-logging",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\unencrypted-storage\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_145",
+                    "bc_check_id": "BC_AWS_GENERAL_56",
+                    "check_name": "Ensure that S3 buckets are encrypted with KMS by default",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_s3_bucket": {
+                                "tdl87_cis_trail_logs": {
+                                    "__end_line__": 17,
+                                    "__start_line__": 14,
+                                    "bucket": [
+                                        "tdl87-checkov-validation-cis-trail-logs"
+                                    ],
+                                    "force_destroy": [
+                                        true
+                                    ],
+                                    "__address__": "module.cis_benchmark.aws_s3_bucket.tdl87_cis_trail_logs",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "rule/apply_server_side_encryption_by_default/sse_algorithm",
+                            "server_side_encryption_configuration/rule/apply_server_side_encryption_by_default/sse_algorithm",
+                            "resource_type"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\cis-benchmark\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/cis-benchmark/main.tf",
+                    "file_line_range": [
+                        14,
+                        17
+                    ],
+                    "resource": "module.cis_benchmark.aws_s3_bucket.tdl87_cis_trail_logs",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-that-s3-buckets-are-encrypted-with-kms-by-default",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_145",
+                    "bc_check_id": "BC_AWS_GENERAL_56",
+                    "check_name": "Ensure that S3 buckets are encrypted with KMS by default",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_s3_bucket": {
+                                "tdl87_public": {
+                                    "__end_line__": 6,
+                                    "__start_line__": 3,
+                                    "bucket": [
+                                        "tdl87-checkov-validation-public"
+                                    ],
+                                    "force_destroy": [
+                                        true
+                                    ],
+                                    "__address__": "module.public_storage.aws_s3_bucket.tdl87_public",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "rule/apply_server_side_encryption_by_default/sse_algorithm",
+                            "server_side_encryption_configuration/rule/apply_server_side_encryption_by_default/sse_algorithm",
+                            "resource_type"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\public-storage\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/public-storage/main.tf",
+                    "file_line_range": [
+                        3,
+                        6
+                    ],
+                    "resource": "module.public_storage.aws_s3_bucket.tdl87_public",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-that-s3-buckets-are-encrypted-with-kms-by-default",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_145",
+                    "bc_check_id": "BC_AWS_GENERAL_56",
+                    "check_name": "Ensure that S3 buckets are encrypted with KMS by default",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_s3_bucket": {
+                                "tdl87_unencrypted": {
+                                    "__end_line__": 6,
+                                    "__start_line__": 3,
+                                    "bucket": [
+                                        "tdl87-checkov-validation-unencrypted"
+                                    ],
+                                    "force_destroy": [
+                                        true
+                                    ],
+                                    "__address__": "module.unencrypted_storage.aws_s3_bucket.tdl87_unencrypted",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "rule/apply_server_side_encryption_by_default/sse_algorithm",
+                            "server_side_encryption_configuration/rule/apply_server_side_encryption_by_default/sse_algorithm",
+                            "resource_type"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\unencrypted-storage\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\unencrypted-storage\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/unencrypted-storage/main.tf",
+                    "file_line_range": [
+                        3,
+                        6
+                    ],
+                    "resource": "module.unencrypted_storage.aws_s3_bucket.tdl87_unencrypted",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-that-s3-buckets-are-encrypted-with-kms-by-default",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\unencrypted-storage\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_144",
+                    "bc_check_id": "BC_AWS_GENERAL_72",
+                    "check_name": "Ensure that S3 bucket has cross-region replication enabled",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_s3_bucket": {
+                                "tdl87_cis_trail_logs": {
+                                    "__end_line__": 17,
+                                    "__start_line__": 14,
+                                    "bucket": [
+                                        "tdl87-checkov-validation-cis-trail-logs"
+                                    ],
+                                    "force_destroy": [
+                                        true
+                                    ],
+                                    "__address__": "module.cis_benchmark.aws_s3_bucket.tdl87_cis_trail_logs",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "rule/*/status",
+                            "resource_type",
+                            "replication_configuration/rules/*/status"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\cis-benchmark\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/cis-benchmark/main.tf",
+                    "file_line_range": [
+                        14,
+                        17
+                    ],
+                    "resource": "module.cis_benchmark.aws_s3_bucket.tdl87_cis_trail_logs",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-that-s3-bucket-has-cross-region-replication-enabled",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_144",
+                    "bc_check_id": "BC_AWS_GENERAL_72",
+                    "check_name": "Ensure that S3 bucket has cross-region replication enabled",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_s3_bucket": {
+                                "tdl87_public": {
+                                    "__end_line__": 6,
+                                    "__start_line__": 3,
+                                    "bucket": [
+                                        "tdl87-checkov-validation-public"
+                                    ],
+                                    "force_destroy": [
+                                        true
+                                    ],
+                                    "__address__": "module.public_storage.aws_s3_bucket.tdl87_public",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "rule/*/status",
+                            "resource_type",
+                            "replication_configuration/rules/*/status"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\public-storage\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/public-storage/main.tf",
+                    "file_line_range": [
+                        3,
+                        6
+                    ],
+                    "resource": "module.public_storage.aws_s3_bucket.tdl87_public",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-that-s3-bucket-has-cross-region-replication-enabled",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_144",
+                    "bc_check_id": "BC_AWS_GENERAL_72",
+                    "check_name": "Ensure that S3 bucket has cross-region replication enabled",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_s3_bucket": {
+                                "tdl87_unencrypted": {
+                                    "__end_line__": 6,
+                                    "__start_line__": 3,
+                                    "bucket": [
+                                        "tdl87-checkov-validation-unencrypted"
+                                    ],
+                                    "force_destroy": [
+                                        true
+                                    ],
+                                    "__address__": "module.unencrypted_storage.aws_s3_bucket.tdl87_unencrypted",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "rule/*/status",
+                            "resource_type",
+                            "replication_configuration/rules/*/status"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\unencrypted-storage\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\unencrypted-storage\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/unencrypted-storage/main.tf",
+                    "file_line_range": [
+                        3,
+                        6
+                    ],
+                    "resource": "module.unencrypted_storage.aws_s3_bucket.tdl87_unencrypted",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-general-policies/ensure-that-s3-bucket-has-cross-region-replication-enabled",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\unencrypted-storage\\main.tf"
+                },
+                {
+                    "check_id": "CKV2_AWS_5",
+                    "bc_check_id": "BC_AWS_NETWORKING_51",
+                    "check_name": "Ensure that Security Groups are attached to another resource",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_security_group": {
+                                "tdl87_open_ssh_from_internet": {
+                                    "__end_line__": 21,
+                                    "__start_line__": 3,
+                                    "description": [
+                                        "TDL-87: intentionally allows SSH from 0.0.0.0/0"
+                                    ],
+                                    "egress": [
+                                        {
+                                            "cidr_blocks": [
+                                                [
+                                                    "0.0.0.0/0"
+                                                ]
+                                            ],
+                                            "from_port": [
+                                                0
+                                            ],
+                                            "protocol": [
+                                                "-1"
+                                            ],
+                                            "to_port": [
+                                                0
+                                            ]
+                                        }
+                                    ],
+                                    "ingress": [
+                                        {
+                                            "cidr_blocks": [
+                                                [
+                                                    "0.0.0.0/0"
+                                                ]
+                                            ],
+                                            "description": [
+                                                "SSH from anywhere"
+                                            ],
+                                            "from_port": [
+                                                22
+                                            ],
+                                            "protocol": [
+                                                "tcp"
+                                            ],
+                                            "to_port": [
+                                                22
+                                            ]
+                                        }
+                                    ],
+                                    "name": [
+                                        "tdl87-checkov-validation-open-ssh"
+                                    ],
+                                    "__address__": "module.firewall.aws_security_group.tdl87_open_ssh_from_internet",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "resource_type",
+                            "networking"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\firewall\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\firewall\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/firewall/main.tf",
+                    "file_line_range": [
+                        3,
+                        21
+                    ],
+                    "resource": "module.firewall.aws_security_group.tdl87_open_ssh_from_internet",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-networking-policies/ensure-that-security-groups-are-attached-to-ec2-instances-or-elastic-network-interfaces-enis",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\firewall\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_21",
+                    "bc_check_id": "BC_AWS_S3_16",
+                    "check_name": "Ensure all data stored in the S3 bucket have versioning enabled",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_s3_bucket": {
+                                "tdl87_cis_trail_logs": {
+                                    "__end_line__": 17,
+                                    "__start_line__": 14,
+                                    "bucket": [
+                                        "tdl87-checkov-validation-cis-trail-logs"
+                                    ],
+                                    "force_destroy": [
+                                        true
+                                    ],
+                                    "__address__": "module.cis_benchmark.aws_s3_bucket.tdl87_cis_trail_logs",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "versioning/enabled",
+                            "resource_type",
+                            "versioning_configuration/status"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\cis-benchmark\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/cis-benchmark/main.tf",
+                    "file_line_range": [
+                        14,
+                        17
+                    ],
+                    "resource": "module.cis_benchmark.aws_s3_bucket.tdl87_cis_trail_logs",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-16-enable-versioning",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_21",
+                    "bc_check_id": "BC_AWS_S3_16",
+                    "check_name": "Ensure all data stored in the S3 bucket have versioning enabled",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_s3_bucket": {
+                                "tdl87_public": {
+                                    "__end_line__": 6,
+                                    "__start_line__": 3,
+                                    "bucket": [
+                                        "tdl87-checkov-validation-public"
+                                    ],
+                                    "force_destroy": [
+                                        true
+                                    ],
+                                    "__address__": "module.public_storage.aws_s3_bucket.tdl87_public",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "versioning/enabled",
+                            "resource_type",
+                            "versioning_configuration/status"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\public-storage\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/public-storage/main.tf",
+                    "file_line_range": [
+                        3,
+                        6
+                    ],
+                    "resource": "module.public_storage.aws_s3_bucket.tdl87_public",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-16-enable-versioning",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf"
+                },
+                {
+                    "check_id": "CKV_AWS_21",
+                    "bc_check_id": "BC_AWS_S3_16",
+                    "check_name": "Ensure all data stored in the S3 bucket have versioning enabled",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_s3_bucket": {
+                                "tdl87_unencrypted": {
+                                    "__end_line__": 6,
+                                    "__start_line__": 3,
+                                    "bucket": [
+                                        "tdl87-checkov-validation-unencrypted"
+                                    ],
+                                    "force_destroy": [
+                                        true
+                                    ],
+                                    "__address__": "module.unencrypted_storage.aws_s3_bucket.tdl87_unencrypted",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "versioning/enabled",
+                            "resource_type",
+                            "versioning_configuration/status"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\unencrypted-storage\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\unencrypted-storage\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/unencrypted-storage/main.tf",
+                    "file_line_range": [
+                        3,
+                        6
+                    ],
+                    "resource": "module.unencrypted_storage.aws_s3_bucket.tdl87_unencrypted",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/s3-policies/s3-16-enable-versioning",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\unencrypted-storage\\main.tf"
+                },
+                {
+                    "check_id": "CKV2_AWS_6",
+                    "bc_check_id": "BC_AWS_NETWORKING_52",
+                    "check_name": "Ensure that S3 bucket has a Public Access block",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_s3_bucket": {
+                                "tdl87_public": {
+                                    "__end_line__": 6,
+                                    "__start_line__": 3,
+                                    "bucket": [
+                                        "tdl87-checkov-validation-public"
+                                    ],
+                                    "force_destroy": [
+                                        true
+                                    ],
+                                    "__address__": "module.public_storage.aws_s3_bucket.tdl87_public",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "block_public_policy",
+                            "resource_type",
+                            "block_public_acls"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\public-storage\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/public-storage/main.tf",
+                    "file_line_range": [
+                        3,
+                        6
+                    ],
+                    "resource": "module.public_storage.aws_s3_bucket.tdl87_public",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-networking-policies/s3-bucket-should-have-public-access-blocks-defaults-to-false-if-the-public-access-block-is-not-attached",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\public-storage\\main.tf"
+                },
+                {
+                    "check_id": "CKV2_AWS_6",
+                    "bc_check_id": "BC_AWS_NETWORKING_52",
+                    "check_name": "Ensure that S3 bucket has a Public Access block",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_s3_bucket": {
+                                "tdl87_cis_trail_logs": {
+                                    "__end_line__": 17,
+                                    "__start_line__": 14,
+                                    "bucket": [
+                                        "tdl87-checkov-validation-cis-trail-logs"
+                                    ],
+                                    "force_destroy": [
+                                        true
+                                    ],
+                                    "__address__": "module.cis_benchmark.aws_s3_bucket.tdl87_cis_trail_logs",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "block_public_policy",
+                            "resource_type",
+                            "block_public_acls"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\cis-benchmark\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/cis-benchmark/main.tf",
+                    "file_line_range": [
+                        14,
+                        17
+                    ],
+                    "resource": "module.cis_benchmark.aws_s3_bucket.tdl87_cis_trail_logs",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-networking-policies/s3-bucket-should-have-public-access-blocks-defaults-to-false-if-the-public-access-block-is-not-attached",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\cis-benchmark\\main.tf"
+                },
+                {
+                    "check_id": "CKV2_AWS_6",
+                    "bc_check_id": "BC_AWS_NETWORKING_52",
+                    "check_name": "Ensure that S3 bucket has a Public Access block",
+                    "check_result": {
+                        "result": "FAILED",
+                        "entity": {
+                            "aws_s3_bucket": {
+                                "tdl87_unencrypted": {
+                                    "__end_line__": 6,
+                                    "__start_line__": 3,
+                                    "bucket": [
+                                        "tdl87-checkov-validation-unencrypted"
+                                    ],
+                                    "force_destroy": [
+                                        true
+                                    ],
+                                    "__address__": "module.unencrypted_storage.aws_s3_bucket.tdl87_unencrypted",
+                                    "__provider_address__": "aws.default"
+                                }
+                            }
+                        },
+                        "evaluated_keys": [
+                            "block_public_policy",
+                            "resource_type",
+                            "block_public_acls"
+                        ]
+                    },
+                    "code_block": null,
+                    "file_path": "\\unencrypted-storage\\main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\unencrypted-storage\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/unencrypted-storage/main.tf",
+                    "file_line_range": [
+                        3,
+                        6
+                    ],
+                    "resource": "module.unencrypted_storage.aws_s3_bucket.tdl87_unencrypted",
+                    "evaluations": null,
+                    "check_class": "checkov.common.graph.checks_infra.base_check",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/aws-policies/aws-networking-policies/s3-bucket-should-have-public-access-blocks-defaults-to-false-if-the-public-access-block-is-not-attached",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\unencrypted-storage\\main.tf"
+                }
+            ]
+        },
+        "summary": {
+            "passed": 24,
+            "failed": 44,
+            "skipped": 0,
+            "parsing_errors": 0,
+            "resource_count": 10,
+            "checkov_version": "3.4.15"
+        }
+    },
+    {
+        "check_type": "secrets",
+        "results": {
+            "failed_checks": [
+                {
+                    "check_id": "CKV_SECRET_6",
+                    "bc_check_id": "BC_GIT_6",
+                    "check_name": "Base64 High Entropy String",
+                    "check_result": {
+                        "result": "FAILED"
+                    },
+                    "code_block": null,
+                    "file_path": "/main.tf",
+                    "file_abs_path": "C:\\Users\\prath\\C-C-CPD-Test\\TDL-87-IaC-Checkov-Validation\\terraform\\main.tf",
+                    "repo_file_path": "/C-C-CPD-Test/TDL-87-IaC-Checkov-Validation/terraform/main.tf",
+                    "file_line_range": [
+                        12,
+                        13
+                    ],
+                    "resource": "d27e3a7e8c50c36f9c3469b2b6702e0ac76868c5",
+                    "evaluations": null,
+                    "check_class": "",
+                    "fixed_definition": null,
+                    "entity_tags": null,
+                    "caller_file_path": null,
+                    "caller_file_line_range": null,
+                    "resource_address": null,
+                    "severity": null,
+                    "bc_category": null,
+                    "benchmarks": null,
+                    "description": null,
+                    "short_description": null,
+                    "vulnerability_details": null,
+                    "connected_node": null,
+                    "guideline": "https://docs.prismacloud.io/en/enterprise-edition/policy-reference/secrets-policies/secrets-policy-index/git-secrets-6",
+                    "details": [],
+                    "check_len": null,
+                    "definition_context_file_path": null,
+                    "validation_status": "Unavailable",
+                    "added_commit_hash": "",
+                    "removed_commit_hash": "",
+                    "added_by": "",
+                    "removed_date": "",
+                    "added_date": ""
+                }
+            ]
+        },
+        "summary": {
+            "passed": 0,
+            "failed": 1,
+            "skipped": 0,
+            "parsing_errors": 0,
+            "resource_count": 1,
+            "checkov_version": "3.4.15"
+        }
+    }
+]

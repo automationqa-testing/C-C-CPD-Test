@@ -1,0 +1,332 @@
+{
+  "checkov_version": "3.4.15",
+  "tdl87_parser_buckets": {
+    "open_firewall": [
+      "CKV_AWS_24",
+      "CKV_AWS_25"
+    ],
+    "unencrypted_storage": [
+      "CKV_AWS_3",
+      "CKV_AWS_145",
+      "CKV_AWS_189"
+    ],
+    "public_storage": [
+      "CKV_AWS_53",
+      "CKV_AWS_54",
+      "CKV_AWS_55",
+      "CKV_AWS_56",
+      "CKV_AWS_70"
+    ],
+    "cis_benchmark": [
+      "CKV_AWS_9",
+      "CKV_AWS_10",
+      "CKV_AWS_11",
+      "CKV_AWS_12",
+      "CKV_AWS_14",
+      "CKV_AWS_15",
+      "CKV_AWS_36"
+    ]
+  },
+  "testable_metrics": {
+    "open_firewall": "iac.open_firewall_score",
+    "unencrypted_storage": "iac.unencrypted_storage_score",
+    "public_storage": "iac.public_storage_score",
+    "cis_benchmark": "iac.cis_benchmark_score"
+  },
+  "planted_reference_scores_after_fix": {
+    "iac.open_firewall_score": 10,
+    "iac.unencrypted_storage_score": 25,
+    "iac.public_storage_score": 20,
+    "iac.cis_benchmark_score": "depends on CIS-tagged pass/fail set"
+  },
+  "scenarios": {
+    "firewall": {
+      "primary_bucket": "open_firewall",
+      "failed_check_count": 5,
+      "failed_checks": [
+        {
+          "check_id": "CKV_AWS_23",
+          "check_name": "Ensure every security group and rule has a description",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_382",
+          "check_name": "Ensure no security groups allow egress from 0.0.0.0:0 to port -1",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_24",
+          "check_name": "Ensure no security groups allow ingress from 0.0.0.0:0 to port 22",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_25",
+          "check_name": "Ensure no security groups allow ingress from 0.0.0.0:0 to port 3389",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV2_AWS_5",
+          "check_name": "Ensure that Security Groups are attached to another resource",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        }
+      ]
+    },
+    "unencrypted-storage": {
+      "primary_bucket": "unencrypted_storage",
+      "failed_check_count": 9,
+      "failed_checks": [
+        {
+          "check_id": "CKV_AWS_3",
+          "check_name": "Ensure all data stored in the EBS is securely encrypted",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_189",
+          "check_name": "Ensure EBS Volume is encrypted by KMS using a customer managed Key (CMK)",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV2_AWS_62",
+          "check_name": "Ensure S3 buckets should have event notifications enabled",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV2_AWS_6",
+          "check_name": "Ensure that S3 bucket has a Public Access block",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_18",
+          "check_name": "Ensure the S3 bucket has access logging enabled",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_21",
+          "check_name": "Ensure all data stored in the S3 bucket have versioning enabled",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_145",
+          "check_name": "Ensure that S3 buckets are encrypted with KMS by default",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV2_AWS_61",
+          "check_name": "Ensure that an S3 bucket has a lifecycle configuration",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_144",
+          "check_name": "Ensure that S3 bucket has cross-region replication enabled",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        }
+      ]
+    },
+    "public-storage": {
+      "primary_bucket": "public_storage",
+      "failed_check_count": 12,
+      "failed_checks": [
+        {
+          "check_id": "CKV_AWS_53",
+          "check_name": "Ensure S3 bucket has block public ACLS enabled",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_54",
+          "check_name": "Ensure S3 bucket has block public policy enabled",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_55",
+          "check_name": "Ensure S3 bucket has ignore public ACLs enabled",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_56",
+          "check_name": "Ensure S3 bucket has 'restrict_public_buckets' enabled",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_70",
+          "check_name": "Ensure S3 bucket does not allow an action with any Principal",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV2_AWS_62",
+          "check_name": "Ensure S3 buckets should have event notifications enabled",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_144",
+          "check_name": "Ensure that S3 bucket has cross-region replication enabled",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_21",
+          "check_name": "Ensure all data stored in the S3 bucket have versioning enabled",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV2_AWS_6",
+          "check_name": "Ensure that S3 bucket has a Public Access block",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_145",
+          "check_name": "Ensure that S3 buckets are encrypted with KMS by default",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV2_AWS_61",
+          "check_name": "Ensure that an S3 bucket has a lifecycle configuration",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_18",
+          "check_name": "Ensure the S3 bucket has access logging enabled",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        }
+      ]
+    },
+    "cis-benchmark": {
+      "primary_bucket": "cis_benchmark",
+      "failed_check_count": 18,
+      "failed_checks": [
+        {
+          "check_id": "CKV_AWS_252",
+          "check_name": "Ensure CloudTrail defines an SNS Topic",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_35",
+          "check_name": "Ensure CloudTrail logs are encrypted at rest using KMS CMKs",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_36",
+          "check_name": "Ensure CloudTrail log file validation is enabled",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_67",
+          "check_name": "Ensure CloudTrail is enabled in all Regions",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_9",
+          "check_name": "Ensure IAM password policy expires passwords within 90 days or less",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_10",
+          "check_name": "Ensure IAM password policy requires minimum length of 14 or greater",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_11",
+          "check_name": "Ensure IAM password policy requires at least one lowercase letter",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_12",
+          "check_name": "Ensure IAM password policy requires at least one number",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_14",
+          "check_name": "Ensure IAM password policy requires at least one symbol",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_15",
+          "check_name": "Ensure IAM password policy requires at least one uppercase letter",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV2_AWS_10",
+          "check_name": "Ensure CloudTrail trails are integrated with CloudWatch Logs",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV2_AWS_62",
+          "check_name": "Ensure S3 buckets should have event notifications enabled",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV2_AWS_6",
+          "check_name": "Ensure that S3 bucket has a Public Access block",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV2_AWS_61",
+          "check_name": "Ensure that an S3 bucket has a lifecycle configuration",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_145",
+          "check_name": "Ensure that S3 buckets are encrypted with KMS by default",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_18",
+          "check_name": "Ensure the S3 bucket has access logging enabled",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_144",
+          "check_name": "Ensure that S3 bucket has cross-region replication enabled",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        },
+        {
+          "check_id": "CKV_AWS_21",
+          "check_name": "Ensure all data stored in the S3 bucket have versioning enabled",
+          "file_path": "\\main.tf",
+          "benchmarks": null
+        }
+      ]
+    }
+  }
+}
