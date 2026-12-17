@@ -1,0 +1,9 @@
+{
+  "name": "tp6321-deep-app",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "npm@10.8.2",
+  "engines": {
+    "node": "20"
+  }
+}
