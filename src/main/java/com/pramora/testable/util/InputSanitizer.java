@@ -51,4 +51,9 @@ public final class InputSanitizer {
     public static int sanitizedLength(String raw) {
         return sanitize(raw).length();
     }
+
+    /** True when sanitize would return empty; TDL-92 Test B newest commit on {@code Java_check-tdl92-testb}. */
+    public static boolean isEmptyAfterSanitize(String raw) {
+        return sanitizedLength(raw) == 0;
+    }
 }

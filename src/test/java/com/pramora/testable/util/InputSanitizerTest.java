@@ -51,4 +51,11 @@ public class InputSanitizerTest {
         assertEquals(0, InputSanitizer.sanitizedLength(null));
         assertEquals(9, InputSanitizer.sanitizedLength("order-123"));
     }
+
+    @Test
+    public void emptyAfterSanitizeDetectsBlankInput() {
+        assertTrue(InputSanitizer.isEmptyAfterSanitize(null));
+        assertTrue(InputSanitizer.isEmptyAfterSanitize("!!!"));
+        assertFalse(InputSanitizer.isEmptyAfterSanitize("ok"));
+    }
 }
