@@ -45,4 +45,10 @@ public class InputSanitizerTest {
         assertTrue(InputSanitizer.isMissing("   "));
         assertFalse(InputSanitizer.isMissing("order-1"));
     }
+
+    @Test
+    public void sanitizedLengthMatchesSanitizedValue() {
+        assertEquals(0, InputSanitizer.sanitizedLength(null));
+        assertEquals(9, InputSanitizer.sanitizedLength("order-123"));
+    }
 }

@@ -46,4 +46,9 @@ public final class InputSanitizer {
         var safe = sanitize(value);
         return safe.isEmpty() ? "" : safe.charAt(0) + "*".repeat(Math.max(0, safe.length() - 1));
     }
+
+    /** Length after {@link #sanitize}; used for coverage-delta QA on TDL-92 commit B. */
+    public static int sanitizedLength(String raw) {
+        return sanitize(raw).length();
+    }
 }
